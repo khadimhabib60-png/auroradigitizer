@@ -1,0 +1,8 @@
+{
+  "name": "Remix The Aurora Custom Digitizers",
+  "description": "Full-stack embroidery digitizing, vector art conversion, and custom apparel platform by The Aurora Custom Digitizers. 3D stitch simulation, instant quotes, DST/PES files, and 24/7 client portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

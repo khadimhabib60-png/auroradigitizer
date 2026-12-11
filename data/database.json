@@ -1,0 +1,703 @@
+{
+  "users": [
+    {
+      "id": "usr-admin-1",
+      "name": "Marcus Vance",
+      "email": "admin@theaurora.com",
+      "role": "admin",
+      "phone": "(214) 555-0192",
+      "company": "The Aurora Custom Digitizers",
+      "created_at": "2026-01-10T09:00:00.000Z"
+    },
+    {
+      "id": "usr-cust-1",
+      "name": "Devon Miller",
+      "email": "client@brandco.com",
+      "role": "customer",
+      "phone": "(512) 555-8371",
+      "company": "Miller Brand & Co.",
+      "created_at": "2026-02-15T14:30:00.000Z"
+    },
+    {
+      "id": "usr-cust-2",
+      "name": "Sarah Jenkins",
+      "email": "sarah@apexapparel.com",
+      "role": "customer",
+      "phone": "(312) 555-4920",
+      "company": "Apex Athletic Goods",
+      "created_at": "2026-02-20T11:15:00.000Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-hoodie-1",
+      "title": "Heritage Heavyweight Vintage French Terry Hoodie",
+      "description": "Ultra-dense 460 GSM premium combed cotton fleece designed specifically for high-density 3D puff and flat embroidery. Double-needle coverstitched seams, preshrunk with a relaxed streetwear cut.",
+      "price": 0,
+      "category": "hoodie",
+      "images": [
+        "/src/assets/images/hoodie_apparel_1788702112605.jpg"
+      ],
+      "variants": [
+        {
+          "id": "var-h1-s-blk",
+          "size": "S",
+          "color": "Vintage Black",
+          "colorHex": "#1c1917",
+          "sku": "TC-HD1-BLK-S",
+          "stock": 35
+        },
+        {
+          "id": "var-h1-m-blk",
+          "size": "M",
+          "color": "Vintage Black",
+          "colorHex": "#1c1917",
+          "sku": "TC-HD1-BLK-M",
+          "stock": 48
+        },
+        {
+          "id": "var-h1-l-blk",
+          "size": "L",
+          "color": "Vintage Black",
+          "colorHex": "#1c1917",
+          "sku": "TC-HD1-BLK-L",
+          "stock": 60
+        },
+        {
+          "id": "var-h1-xl-blk",
+          "size": "XL",
+          "color": "Vintage Black",
+          "colorHex": "#1c1917",
+          "sku": "TC-HD1-BLK-XL",
+          "stock": 22
+        },
+        {
+          "id": "var-h1-m-oat",
+          "size": "M",
+          "color": "Oatmeal Heather",
+          "colorHex": "#d6d3d1",
+          "sku": "TC-HD1-OAT-M",
+          "stock": 25
+        },
+        {
+          "id": "var-h1-l-oat",
+          "size": "L",
+          "color": "Oatmeal Heather",
+          "colorHex": "#d6d3d1",
+          "sku": "TC-HD1-OAT-L",
+          "stock": 30
+        },
+        {
+          "id": "var-h1-m-olv",
+          "size": "M",
+          "color": "Forest Olive",
+          "colorHex": "#2d3b2d",
+          "sku": "TC-HD1-OLV-M",
+          "stock": 18
+        }
+      ],
+      "status": "active",
+      "rating": 4.9,
+      "reviewCount": 42,
+      "featured": true,
+      "tags": [
+        "Best Seller",
+        "Heavyweight",
+        "3D Puff Ready"
+      ],
+      "fabricSpecs": "460 GSM 100% Ring-Spun Combed Cotton Fleece, Preshrunk",
+      "created_at": "2026-01-12T10:00:00.000Z"
+    },
+    {
+      "id": "prod-cap-1",
+      "title": "Pro-Stitched Structured 6-Panel Snapback Cap",
+      "description": "Firm buckram front panels engineered to prevent embroidery puckering and thread distortion. Features a classic green undervisor, reinforced moisture-wicking sweatband, and adjustable snap closure.",
+      "price": 0,
+      "category": "cap",
+      "images": [
+        "/src/assets/images/cap_3d_embroidery_1788702032288.jpg"
+      ],
+      "variants": [
+        {
+          "id": "var-c1-blk",
+          "size": "One Size (Adjustable)",
+          "color": "Stealth Black",
+          "colorHex": "#0c0a09",
+          "sku": "TC-CP1-BLK",
+          "stock": 85
+        },
+        {
+          "id": "var-c1-nvy",
+          "size": "One Size (Adjustable)",
+          "color": "Midnight Navy",
+          "colorHex": "#1e293b",
+          "sku": "TC-CP1-NVY",
+          "stock": 64
+        },
+        {
+          "id": "var-c1-chr",
+          "size": "One Size (Adjustable)",
+          "color": "Heather Charcoal",
+          "colorHex": "#475569",
+          "sku": "TC-CP1-CHR",
+          "stock": 40
+        }
+      ],
+      "status": "active",
+      "rating": 4.8,
+      "reviewCount": 29,
+      "featured": true,
+      "tags": [
+        "Hat Specialty",
+        "High Density"
+      ],
+      "fabricSpecs": "80% Acrylic / 20% Wool Blend, Structured 6-Panel High Profile",
+      "created_at": "2026-01-15T11:20:00.000Z"
+    },
+    {
+      "id": "prod-patch-1",
+      "title": "Custom Laser-Cut Merrowed Edge 3D Embroidered Patch",
+      "description": "Commercial-grade embroidered emblem with over 15,000 stitch capacity, overlocked merrowed border, and industrial heat-seal iron-on or Velcro hook-and-loop backing options.",
+      "price": 0,
+      "category": "patch",
+      "images": [
+        "/src/assets/images/custom_patches_stack_1788702051334.jpg"
+      ],
+      "variants": [
+        {
+          "id": "var-p1-iron-35",
+          "size": "3.5\" Circle",
+          "color": "Heat-Seal Iron On",
+          "colorHex": "#f59e0b",
+          "sku": "TC-PT1-IRON-35",
+          "stock": 150
+        },
+        {
+          "id": "var-p1-vlc-35",
+          "size": "3.5\" Circle",
+          "color": "Velcro Hook Backing",
+          "colorHex": "#3b82f6",
+          "sku": "TC-PT1-VLC-35",
+          "stock": 120
+        },
+        {
+          "id": "var-p1-vlc-shld",
+          "size": "4.0\" Shield",
+          "color": "Velcro Hook Backing",
+          "colorHex": "#10b981",
+          "sku": "TC-PT1-VLC-SHLD",
+          "stock": 80
+        }
+      ],
+      "status": "active",
+      "rating": 5,
+      "reviewCount": 68,
+      "featured": true,
+      "tags": [
+        "Custom Crest",
+        "Merrowed Border",
+        "Durable"
+      ],
+      "fabricSpecs": "100% Poly Twill Base + High-Sheen Rayon Thread + Merrowed Overlock",
+      "created_at": "2026-01-18T16:00:00.000Z"
+    },
+    {
+      "id": "prod-tee-1",
+      "title": "Tailored 240 GSM Combed Ring-Spun Heavyweight Tee",
+      "description": "Substantial, tight-knit 100% combed cotton surface that delivers crisp micro-text and intricate logo stitch definition without puckering. Boxy streetwear drape with 1-inch bound collar.",
+      "price": 0,
+      "category": "tshirt",
+      "images": [
+        "/src/assets/images/left_chest_polo_1788702092528.jpg"
+      ],
+      "variants": [
+        {
+          "id": "var-t1-s-wht",
+          "size": "S",
+          "color": "Optical White",
+          "colorHex": "#f8fafc",
+          "sku": "TC-TE1-WHT-S",
+          "stock": 45
+        },
+        {
+          "id": "var-t1-m-wht",
+          "size": "M",
+          "color": "Optical White",
+          "colorHex": "#f8fafc",
+          "sku": "TC-TE1-WHT-M",
+          "stock": 70
+        },
+        {
+          "id": "var-t1-l-wht",
+          "size": "L",
+          "color": "Optical White",
+          "colorHex": "#f8fafc",
+          "sku": "TC-TE1-WHT-L",
+          "stock": 65
+        },
+        {
+          "id": "var-t1-xl-wht",
+          "size": "XL",
+          "color": "Optical White",
+          "colorHex": "#f8fafc",
+          "sku": "TC-TE1-WHT-XL",
+          "stock": 30
+        },
+        {
+          "id": "var-t1-m-blk",
+          "size": "M",
+          "color": "Pitch Black",
+          "colorHex": "#09090b",
+          "sku": "TC-TE1-BLK-M",
+          "stock": 80
+        },
+        {
+          "id": "var-t1-l-blk",
+          "size": "L",
+          "color": "Pitch Black",
+          "colorHex": "#09090b",
+          "sku": "TC-TE1-BLK-L",
+          "stock": 75
+        }
+      ],
+      "status": "active",
+      "rating": 4.8,
+      "reviewCount": 34,
+      "featured": false,
+      "tags": [
+        "Heavy Cotton",
+        "Left Chest Favorite"
+      ],
+      "fabricSpecs": "240 GSM 100% Combed Compact Ring-Spun Cotton",
+      "created_at": "2026-01-20T14:40:00.000Z"
+    },
+    {
+      "id": "prod-patch-2",
+      "title": "Plush Chenille & Metallic Thread Varsity Crest Patch",
+      "description": "Authentic collegiate varsity styling combining thick wool felt backing, 3D textured chenille yarn loops, and metallic gold embroidery thread outline.",
+      "price": 0,
+      "category": "patch",
+      "images": [
+        "/src/assets/images/aurora_official_logo_1788105647747.jpg"
+      ],
+      "variants": [
+        {
+          "id": "var-p2-gld-40",
+          "size": "4.0\" Varsity Letter",
+          "color": "Crimson / Gold Flake",
+          "colorHex": "#991b1b",
+          "sku": "TC-PT2-CRIM-40",
+          "stock": 50
+        },
+        {
+          "id": "var-p2-nvy-40",
+          "size": "4.0\" Varsity Letter",
+          "color": "Navy / Silver",
+          "colorHex": "#1e3a8a",
+          "sku": "TC-PT2-NVY-40",
+          "stock": 45
+        }
+      ],
+      "status": "active",
+      "rating": 4.9,
+      "reviewCount": 19,
+      "featured": false,
+      "tags": [
+        "Varsity Style",
+        "Chenille",
+        "Metallic Accents"
+      ],
+      "fabricSpecs": "Heavyweight Melton Wool Base + 100% Acrylic Chenille Loops + Madeira Metallic",
+      "created_at": "2026-01-25T08:30:00.000Z"
+    },
+    {
+      "id": "prod-cap-2",
+      "title": "Vintage Unstructured 8-Wale Corduroy Strapback",
+      "description": "Soft-touch premium 8-wale cotton corduroy with a low-profile unstructured crown, self-fabric brass buckle closure, and embroidered tonal eyelets.",
+      "price": 0,
+      "category": "cap",
+      "images": [
+        "/src/assets/images/aurora_official_logo_1788105647747.jpg"
+      ],
+      "variants": [
+        {
+          "id": "var-c2-rst",
+          "size": "One Size (Brass Buckle)",
+          "color": "Rust Terracotta",
+          "colorHex": "#b45309",
+          "sku": "TC-CP2-RST",
+          "stock": 42
+        },
+        {
+          "id": "var-c2-grn",
+          "size": "One Size (Brass Buckle)",
+          "color": "Pine Needle",
+          "colorHex": "#14532d",
+          "sku": "TC-CP2-GRN",
+          "stock": 38
+        },
+        {
+          "id": "var-c2-snd",
+          "size": "One Size (Brass Buckle)",
+          "color": "Vintage Sand",
+          "colorHex": "#e7e5e4",
+          "sku": "TC-CP2-SND",
+          "stock": 29
+        }
+      ],
+      "status": "active",
+      "rating": 4.7,
+      "reviewCount": 22,
+      "featured": false,
+      "tags": [
+        "Corduroy",
+        "Streetwear Accent"
+      ],
+      "fabricSpecs": "100% Cotton 8-Wale Corduroy, Brass Hardware",
+      "created_at": "2026-02-01T12:00:00.000Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-94281",
+      "user_id": "usr-cust-1",
+      "customerName": "Devon Miller",
+      "customerEmail": "client@brandco.com",
+      "items": [
+        {
+          "productId": "prod-hoodie-1",
+          "title": "Heritage Heavyweight Vintage French Terry Hoodie",
+          "category": "hoodie",
+          "variantId": "var-h1-l-blk",
+          "size": "L",
+          "color": "Vintage Black",
+          "sku": "TC-HD1-BLK-L",
+          "quantity": 1,
+          "price": 0,
+          "image": "/src/assets/images/aurora_official_logo_1788105647747.jpg"
+        },
+        {
+          "productId": "prod-patch-1",
+          "title": "Custom Laser-Cut Merrowed Edge 3D Embroidered Patch",
+          "category": "patch",
+          "variantId": "var-p1-vlc-35",
+          "size": "3.5\" Circle",
+          "color": "Velcro Hook Backing",
+          "sku": "TC-PT1-VLC-35",
+          "quantity": 2,
+          "price": 0,
+          "image": "/src/assets/images/aurora_official_logo_1788105647747.jpg"
+        }
+      ],
+      "subtotal": 0,
+      "discountAmount": 0,
+      "discountCode": "FREEQUOTE",
+      "tax": 0,
+      "shippingCost": 0,
+      "shippingMethod": "USPS Priority 2-Day",
+      "total": 0,
+      "status": "shipped",
+      "shipping_address": {
+        "fullName": "Devon Miller",
+        "company": "Miller Brand & Co.",
+        "street": "402 Congress Ave, Suite 600",
+        "city": "Austin",
+        "state": "TX",
+        "zipCode": "78701",
+        "country": "United States",
+        "phone": "(512) 555-8371"
+      },
+      "paymentMethod": "quote_inquiry",
+      "paymentId": "pi_contract_inquiry",
+      "carrier": "USPS",
+      "trackingNumber": "9400111899223841029341",
+      "created_at": "2026-02-24T15:20:00.000Z"
+    },
+    {
+      "id": "ORD-94282",
+      "user_id": "usr-cust-2",
+      "customerName": "Sarah Jenkins",
+      "customerEmail": "sarah@apexapparel.com",
+      "items": [
+        {
+          "productId": "prod-cap-1",
+          "title": "Pro-Stitched Structured 6-Panel Snapback Cap",
+          "category": "cap",
+          "variantId": "var-c1-blk",
+          "size": "One Size (Adjustable)",
+          "color": "Stealth Black",
+          "sku": "TC-CP1-BLK",
+          "quantity": 4,
+          "price": 0,
+          "image": "/src/assets/images/aurora_official_logo_1788105647747.jpg"
+        }
+      ],
+      "subtotal": 0,
+      "discountAmount": 0,
+      "discountCode": "FREEQUOTE",
+      "tax": 0,
+      "shippingCost": 0,
+      "shippingMethod": "UPS Ground Insured",
+      "total": 0,
+      "status": "in_production",
+      "shipping_address": {
+        "fullName": "Sarah Jenkins",
+        "company": "Apex Athletic Goods",
+        "street": "880 N Michigan Ave",
+        "city": "Chicago",
+        "state": "IL",
+        "zipCode": "60611",
+        "country": "United States",
+        "phone": "(312) 555-4920"
+      },
+      "paymentMethod": "quote_inquiry",
+      "paymentId": "pi_contract_inquiry_2",
+      "created_at": "2026-02-27T10:14:00.000Z"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "JOB-7041",
+      "user_id": "usr-cust-1",
+      "customerName": "Devon Miller",
+      "customerEmail": "client@brandco.com",
+      "customerPhone": "(512) 555-8371",
+      "company": "Miller Brand & Co.",
+      "service_type": "digitizing",
+      "title": "Lone Star Craft Division - Left Chest & Trucker Cap Digitizing",
+      "placement": "Left Chest & Cap Front",
+      "dimensions": "3.6\" Wide x 2.2\" High",
+      "fabricType": "Pique Cotton & Structured Cap Buckram",
+      "targetFormat": "Tajima (.DST) + Brother (.PES)",
+      "turnaround": "rush",
+      "uploaded_files": [
+        {
+          "name": "LoneStar_Logo_Vector_Master.pdf",
+          "size": 1420500,
+          "type": "application/pdf",
+          "url": "/src/assets/images/aurora_official_logo_1788105647747.jpg",
+          "uploadedAt": "2026-02-26T14:10:00.000Z"
+        }
+      ],
+      "instructions": "Need clean underlay density on 100% pique cotton so letters don't sink. Also need a modified cap center-out sequence file so the hat crown does not push.",
+      "quoted_price": 0,
+      "status": "quoted",
+      "estimatedStitchCount": 12800,
+      "messages": [
+        {
+          "id": "msg-1",
+          "senderId": "usr-cust-1",
+          "senderName": "Devon Miller",
+          "senderRole": "customer",
+          "message": "Hi Marcus, please ensure the small subtext 'EST. 1984' is legible with tatami fill or small satin stitch.",
+          "timestamp": "2026-02-26T14:15:00.000Z"
+        },
+        {
+          "id": "msg-2",
+          "senderId": "usr-admin-1",
+          "senderName": "Marcus Vance (The Aurora)",
+          "senderRole": "admin",
+          "message": "Understood Devon! We will use a 0.8mm satin column with a center run underlay for crisp micro-lettering. Production worksheet prepared with 4-hour rush turnaround.",
+          "timestamp": "2026-02-26T14:35:00.000Z"
+        }
+      ],
+      "created_at": "2026-02-26T14:10:00.000Z",
+      "updated_at": "2026-02-26T14:35:00.000Z"
+    },
+    {
+      "id": "JOB-7040",
+      "user_id": "usr-cust-2",
+      "customerName": "Sarah Jenkins",
+      "customerEmail": "sarah@apexapparel.com",
+      "customerPhone": "(312) 555-4920",
+      "company": "Apex Athletic Goods",
+      "service_type": "digitizing",
+      "title": "Apex Wolfpack Crest - 3D Puff Embroidery Digitizing",
+      "placement": "Cap Front Center (3D Puff)",
+      "dimensions": "4.5\" Wide x 2.4\" High",
+      "fabricType": "Structured Twill / Foam 3mm",
+      "targetFormat": "Tajima (.DST) + Wilcom (.EMB)",
+      "turnaround": "standard",
+      "uploaded_files": [
+        {
+          "name": "ApexWolf_3D_Emblem.png",
+          "size": 980000,
+          "type": "image/png",
+          "url": "/src/assets/images/aurora_official_logo_1788105647747.jpg",
+          "uploadedAt": "2026-02-22T09:00:00.000Z"
+        }
+      ],
+      "instructions": "Digitize wolf head for 3mm high-density craft foam with capping stitches on top and bottom so foam is cleanly sheared without showing through.",
+      "quoted_price": 0,
+      "status": "completed",
+      "estimatedStitchCount": 16400,
+      "deliverables": [
+        {
+          "name": "ApexWolf_3D_Puff_Cap.DST",
+          "format": "DST",
+          "size": 148200,
+          "url": "/uploads/sample-deliverable-dst.txt",
+          "stitchCount": 16420,
+          "dimensions": "4.5\" x 2.4\"",
+          "colorStops": 4,
+          "uploadedAt": "2026-02-23T11:00:00.000Z"
+        },
+        {
+          "name": "ApexWolf_Production_Worksheet.pdf",
+          "format": "PDF",
+          "size": 420100,
+          "url": "/uploads/sample-worksheet.pdf",
+          "stitchCount": 16420,
+          "dimensions": "4.5\" x 2.4\"",
+          "uploadedAt": "2026-02-23T11:00:00.000Z"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg-3",
+          "senderId": "usr-admin-1",
+          "senderName": "Marcus Vance (The Aurora)",
+          "senderRole": "admin",
+          "message": "Your 3D puff DST file has been stitched and machine-tested with zero thread breaks. Ready for download with color sequence sheet.",
+          "timestamp": "2026-02-23T11:05:00.000Z"
+        }
+      ],
+      "created_at": "2026-02-22T09:00:00.000Z",
+      "updated_at": "2026-02-23T11:05:00.000Z"
+    },
+    {
+      "id": "JOB-7039",
+      "user_id": "usr-cust-1",
+      "customerName": "Devon Miller",
+      "customerEmail": "client@brandco.com",
+      "company": "Miller Brand & Co.",
+      "service_type": "vector",
+      "title": "Vintage Skull Heritage Club - Low-Res JPG to Vector Redraw",
+      "placement": "Jacket Back & Decals",
+      "dimensions": "11.0\" Wide x 14.0\" High",
+      "targetFormat": "Adobe Illustrator (.AI) + Scalable Vector (.SVG)",
+      "turnaround": "standard",
+      "uploaded_files": [
+        {
+          "name": "scanned_sketch_skull.jpg",
+          "size": 850000,
+          "type": "image/jpeg",
+          "url": "/src/assets/images/aurora_official_logo_1788105647747.jpg",
+          "uploadedAt": "2026-02-27T16:00:00.000Z"
+        }
+      ],
+      "instructions": "Clean up pixelated hand-drawn sketch into crisp vectors with separated spot color layers (Pantone Solid Coated) ready for screen printing.",
+      "quoted_price": 0,
+      "status": "in_progress",
+      "messages": [],
+      "created_at": "2026-02-27T16:00:00.000Z",
+      "updated_at": "2026-02-28T09:15:00.000Z"
+    }
+  ],
+  "discounts": [
+    {
+      "id": "disc-1",
+      "code": "FREEQUOTE",
+      "type": "percent",
+      "value": 0,
+      "minOrderAmount": 0,
+      "active": true,
+      "usageCount": 14,
+      "created_at": "2026-01-01T00:00:00.000Z"
+    }
+  ],
+  "subscribers": [
+    {
+      "id": "sub-1",
+      "email": "shop@customthreadsusa.com",
+      "discountCodeIssued": "FREEQUOTE",
+      "source": "homepage_hero",
+      "created_at": "2026-02-10T08:00:00.000Z"
+    },
+    {
+      "id": "sub-2",
+      "email": "production@dallasscreenprint.com",
+      "discountCodeIssued": "FREEQUOTE",
+      "source": "footer",
+      "created_at": "2026-02-18T14:22:00.000Z"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "test-1",
+      "name": "Clayton Hayes",
+      "company": "Lone Star Stitch & Print Co.",
+      "role": "Head of Production (Dallas, TX)",
+      "rating": 5,
+      "comment": "We run 12-head Barudan machines all day. The Aurora digitizing has practically eliminated thread breakage and bird-nesting on our heavy cap orders. The underlay density math is flawless.",
+      "serviceUsed": "3D Puff Cap Digitizing",
+      "verified": true,
+      "created_at": "2026-02-10T00:00:00.000Z"
+    },
+    {
+      "id": "test-2",
+      "name": "Elena Rostova",
+      "company": "District Brand Apparel",
+      "role": "Creative Director (Austin, TX)",
+      "rating": 5,
+      "comment": "Turnaround speed is unbelievable. Submitted a 4-hour rush digitizing quote for an emergency trade show run and had machine-ready Tajima DST files tested and in my inbox in under 3 hours.",
+      "serviceUsed": "Rush Digitizing & Vector",
+      "verified": true,
+      "created_at": "2026-02-14T00:00:00.000Z"
+    },
+    {
+      "id": "test-3",
+      "name": "Brett Zimmerman",
+      "company": "Apex Athletic Goods",
+      "role": "Apparel Merchandiser",
+      "rating": 5,
+      "comment": "The custom crest patches and vector redraws are the highest quality on the market. Ordering custom samples and tracking machine-tested DST files in one dashboard is a game changer.",
+      "serviceUsed": "Crests & Vector Redraw",
+      "verified": true,
+      "created_at": "2026-02-20T00:00:00.000Z"
+    }
+  ],
+  "emails": [
+    {
+      "id": "eml-101",
+      "to": "client@brandco.com",
+      "subject": "Inquiry Confirmed: #ORD-94281 - The Aurora Custom Digitizers",
+      "template": "order_confirmation",
+      "data": {
+        "orderId": "ORD-94281",
+        "total": 0,
+        "itemsCount": 2,
+        "shippingAddress": "402 Congress Ave, Suite 600, Austin, TX"
+      },
+      "sent_at": "2026-02-24T15:20:00.000Z",
+      "read": true
+    },
+    {
+      "id": "eml-102",
+      "to": "client@brandco.com",
+      "subject": "Your Order Has Shipped: #ORD-94281 (USPS Tracking)",
+      "template": "order_shipped",
+      "data": {
+        "orderId": "ORD-94281",
+        "trackingNumber": "9400111899223841029341",
+        "carrier": "USPS Priority 2-Day"
+      },
+      "sent_at": "2026-02-25T10:00:00.000Z",
+      "read": true
+    },
+    {
+      "id": "eml-103",
+      "to": "client@brandco.com",
+      "subject": "Quote Ready: Job #JOB-7041 (Lone Star Craft Division)",
+      "template": "quote_ready",
+      "data": {
+        "jobId": "JOB-7041",
+        "title": "Lone Star Craft Division - Left Chest & Trucker Cap Digitizing",
+        "quotedPrice": 0,
+        "turnaround": "4-Hour Rush"
+      },
+      "sent_at": "2026-02-26T14:35:00.000Z",
+      "read": false
+    }
+  ]
+}
