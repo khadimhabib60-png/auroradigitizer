@@ -1,0 +1,45 @@
+name: Deploy to cPanel
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-cpanel
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Build website
+        run: |
+          npm install --no-audit --no-fund
+          npx vite build
+          npx esbuild server.ts --bundle --platform=node --format=cjs --external:vite --outfile=dist/server.cjs
+
+      # data/ and uploads/ are left out on purpose so live data is never overwritten
+      - name: Prepare files
+        run: |
+          mkdir -p release/src/assets release/tmp
+          cp -r dist app.cjs release/
+          cp -r src/assets/images release/src/assets/
+          echo '{"name":"auroradigitizer","version":"1.0.0","private":true,"main":"app.cjs"}' > release/package.json
+          date -u > release/tmp/restart.txt
+
+      - name: Upload to cPanel
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./release/
+          server-dir: ./
