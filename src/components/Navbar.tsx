@@ -36,9 +36,8 @@ export const Navbar: React.FC<NavbarProps> = ({ currentView, onNavigate }) => {
       <div className="bg-stone-950 text-stone-300 text-[11px] font-medium py-1.5 px-4 border-b border-stone-800">
         <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-3">
-            <span className="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
             <span className="text-stone-200">
-              <strong>The Aurora Custom Digitizers:</strong> 100% Stitch-Tested • 4h Rush &amp; 24h Standard • Custom Patches
+              <strong>The Aurora Custom Digitizers:</strong> 10+ Years Experience · Machine-Tested Files · Custom Patches
             </span>
           </div>
 
@@ -106,7 +105,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentView, onNavigate }) => {
               <button
                 type="button"
                 onClick={() => onNavigate('home')}
-                className={navItemClass('home')}
+                className={`${navItemClass('home')} whitespace-nowrap shrink-0`}
               >
                 Home
               </button>
@@ -118,7 +117,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentView, onNavigate }) => {
                   const elem = document.getElementById('samples-gallery-section');
                   if (elem) elem.scrollIntoView({ behavior: 'smooth' });
                 }}
-                className="relative text-sm font-bold text-amber-700 hover:text-amber-800 transition cursor-pointer flex items-center gap-1.5 py-1.5"
+                className="relative text-sm font-bold text-amber-700 hover:text-amber-800 transition cursor-pointer flex items-center gap-1.5 py-1.5 whitespace-nowrap shrink-0"
               >
                 <Scissors className="w-3.5 h-3.5" />
                 <span>Embroidery &amp; Patches</span>
@@ -127,7 +126,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentView, onNavigate }) => {
               <button
                 type="button"
                 onClick={() => onNavigate('shop')}
-                className={navItemClass('shop')}
+                className={`${navItemClass('shop')} whitespace-nowrap shrink-0`}
               >
                 Apparel &amp; Blanks
               </button>
@@ -225,18 +224,18 @@ export const Navbar: React.FC<NavbarProps> = ({ currentView, onNavigate }) => {
               <button
                 type="button"
                 onClick={() => onNavigate('custom-quote')}
-                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold bg-amber-500 text-stone-950 hover:bg-amber-400 transition cursor-pointer shadow-xs"
+                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold bg-amber-500 text-stone-950 hover:bg-amber-400 transition cursor-pointer shadow-xs whitespace-nowrap shrink-0"
               >
                 <Sparkles className="w-3.5 h-3.5" />
-                <span>Get Instant Quote</span>
+                <span>Get Quote</span>
               </button>
 
               <button
                 type="button"
                 onClick={() => onNavigate('contact')}
-                className={navItemClass('contact')}
+                className={`${navItemClass('contact')} whitespace-nowrap shrink-0`}
               >
-                Contact &amp; WhatsApp
+                Contact &amp; FAQ
               </button>
             </nav>
           </div>
@@ -293,8 +292,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentView, onNavigate }) => {
             }}
             className="w-full text-left px-3 py-2 text-sm font-bold rounded-lg bg-amber-500/10 text-amber-900 border border-amber-500/30 flex items-center justify-between"
           >
-            <span>✨ 3D Designed Samples Gallery (25)</span>
-            <span className="text-[10px] bg-amber-500 text-stone-950 px-2 py-0.5 rounded font-black">3D</span>
+            <span>Embroidery &amp; Patch Samples (25)</span>
           </button>
 
           <button
@@ -327,7 +325,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentView, onNavigate }) => {
             }}
             className="w-full text-left px-3 py-2 text-sm font-bold bg-amber-500 text-stone-950 rounded-lg hover:bg-amber-400"
           >
-            ⚡ Request Custom Artwork Quote
+            Request Custom Quote
           </button>
 
           <div className="pt-2 border-t border-stone-200 space-y-2">

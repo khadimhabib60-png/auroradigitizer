@@ -12,7 +12,20 @@ import {
   AnalyticsSummary
 } from '../src/types';
 
-const DATA_DIR = path.join(process.cwd(), 'data');
+function resolveAppRoot(): string {
+  if (typeof __dirname !== 'undefined') {
+    const parentDir = path.resolve(__dirname, '..');
+    if (fs.existsSync(path.join(parentDir, 'package.json'))) {
+      return parentDir;
+    }
+    if (fs.existsSync(path.join(__dirname, 'package.json'))) {
+      return __dirname;
+    }
+  }
+  return process.cwd();
+}
+
+const DATA_DIR = path.join(resolveAppRoot(), 'data');
 const DB_FILE = path.join(DATA_DIR, 'database.json');
 
 export interface DatabaseSchema {

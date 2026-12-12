@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import {
   Scissors,
   Layers,
@@ -22,15 +22,22 @@ interface ServicesPageProps {
 }
 
 export const ServicesPage: React.FC<ServicesPageProps> = ({ initialService = 'digitizing', onNavigate }) => {
-  const [activeTab, setActiveTab] = useState<'digitizing' | 'patches' | 'vector' | 'separation'>(
-    initialService === 'patches'
+  const resolveTab = (svc?: string): 'digitizing' | 'patches' | 'vector' | 'separation' =>
+    svc === 'patches'
       ? 'patches'
-      : initialService === 'vector'
+      : svc === 'vector'
       ? 'vector'
-      : initialService === 'separation'
+      : svc === 'separation'
       ? 'separation'
-      : 'digitizing'
+      : 'digitizing';
+
+  const [activeTab, setActiveTab] = useState<'digitizing' | 'patches' | 'vector' | 'separation'>(() =>
+    resolveTab(initialService)
   );
+
+  useEffect(() => {
+    setActiveTab(resolveTab(initialService));
+  }, [initialService]);
 
   const WHATSAPP_NUM = '03172868938';
   const WHATSAPP_LINK = 'https://wa.me/923172868938';
@@ -44,32 +51,35 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ initialService = 'di
         animate={{ opacity: 1, y: 0 }}
         className="text-center max-w-3xl mx-auto space-y-3"
       >
-        <span className="text-xs uppercase font-bold tracking-widest text-amber-700">Commercial Art Department</span>
-        <h1 className="font-display text-3xl sm:text-4xl font-extrabold text-stone-900">
-          Professional Digitizing, Custom Patches &amp; Vector Services
+        <div className="text-xs font-bold text-amber-700">
+          10+ Years Experience · Embroidery Digitizing, Custom Patches &amp; Vector Art
+        </div>
+        <h1 className="font-display text-3xl sm:text-4xl font-extrabold text-stone-900 text-balance">
+          Custom Patches, Embroidery Digitizing &amp; Vector Services
         </h1>
         <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
-          Tested and optimized for multi-head commercial embroidery machines, custom patch production, and screen printing presses.
+          Built on over a decade of commercial production experience for Tajima, Barudan, Brother, and Melco machines—delivering clean stitch files, custom patches, and crisp vector artwork with 4-hour rush and 24-hour standard turnaround.
         </p>
 
-        {/* Quick Contact Chips */}
-        <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+        {/* Quick Contact Links */}
+        <div className="flex flex-wrap items-center justify-center gap-4 pt-2 text-xs font-semibold">
           <a
             href={`${WHATSAPP_LINK}?text=${encodeURIComponent('Hi The Aurora Custom Digitizers! I have a commercial project question.')}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-300 text-xs font-bold hover:bg-emerald-100 transition cursor-pointer"
+            className="inline-flex items-center gap-1.5 text-emerald-700 hover:text-emerald-800 hover:underline transition cursor-pointer whitespace-nowrap"
           >
-            <Phone className="w-3.5 h-3.5 text-emerald-600" />
+            <Phone className="w-3.5 h-3.5" />
             <span>WhatsApp Desk: {WHATSAPP_NUM}</span>
           </a>
+          <span aria-hidden="true" className="text-stone-300">·</span>
           <a
             href={INSTAGRAM_LINK}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-purple-50 text-purple-800 border border-purple-300 text-xs font-bold hover:bg-purple-100 transition cursor-pointer"
+            className="inline-flex items-center gap-1.5 text-stone-700 hover:text-stone-900 hover:underline transition cursor-pointer whitespace-nowrap"
           >
-            <Instagram className="w-3.5 h-3.5 text-purple-600" />
+            <Instagram className="w-3.5 h-3.5" />
             <span>@james.theauroracd</span>
           </a>
         </div>
@@ -145,25 +155,25 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ initialService = 'di
           >
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-7 space-y-4">
-                <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-stone-900">
-                  Precision Stitch Sequences &amp; Fabric Calibration
+                <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-stone-900 text-balance">
+                  Hand-Digitized Embroidery Files with 10+ Years Experience
                 </h2>
                 <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
-                  Poor digitizing leads to thread breaks, loose looping, bird-nesting, and needle breakage on high-speed Tajima, Barudan, Brother, and Melco machines. At The Aurora Custom Digitizers, our master digitizers calculate exact pull compensation, stitch angle intersections, and multi-tier underlay grids specifically for your target garment.
+                  Auto-digitizing software causes thread breaks, bird-nesting, and puckering. With 10+ years of manual digitizing experience on Tajima, Barudan, Brother, and Melco machines, we calibrate pull compensation, stitch angles, and underlay density for your exact garment fabric.
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
                   <div className="p-4 bg-white rounded-2xl border border-stone-200 shadow-xs space-y-1.5">
-                    <h4 className="font-bold text-xs text-stone-900">Left Chest &amp; Polos</h4>
+                    <h3 className="font-bold text-xs text-stone-900">Left Chest &amp; Corporate Polos</h3>
                     <p className="text-[11px] text-stone-500">
-                      Dual tatami grid underlay prevents knit fabrics from sinking without making the chest badge cardboard-stiff.
+                      Balanced tatami and center-run underlay keeps knit polos and dri-fit shirts smooth without sinking or stiffness.
                     </p>
                   </div>
 
                   <div className="p-4 bg-white rounded-2xl border border-stone-200 shadow-xs space-y-1.5">
-                    <h4 className="font-bold text-xs text-stone-900">3D Puff Foam Caps</h4>
+                    <h3 className="font-bold text-xs text-stone-900">3D Puff Caps &amp; Jacket Backs</h3>
                     <p className="text-[11px] text-stone-500">
-                      Center-out cap pathing with automated capping stitches at column ends to cut foam cleanly without show-through.
+                      Center-out cap pathing with clean 3mm foam capping and multi-layer shading balanced for structured hats, denim, and leather.
                     </p>
                   </div>
                 </div>
@@ -171,8 +181,8 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ initialService = 'di
                 <div className="flex flex-wrap items-center gap-3 pt-2">
                   <button
                     type="button"
-                    onClick={() => onNavigate('custom-quote')}
-                    className="px-6 py-3 bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs rounded-xl shadow-md transition flex items-center gap-2 cursor-pointer"
+                    onClick={() => onNavigate('custom-quote', 'digitizing')}
+                    className="px-6 py-3 bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs rounded-xl shadow-md transition flex items-center gap-2 cursor-pointer whitespace-nowrap"
                   >
                     <Scissors className="w-4 h-4" />
                     <span>Request Digitizing Quote</span>
@@ -182,7 +192,7 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ initialService = 'di
                     href={`${WHATSAPP_LINK}?text=${encodeURIComponent('Hi James! I need a digitizing quote for an embroidery file.')}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-5 py-3 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs rounded-xl shadow-xs transition flex items-center gap-1.5 cursor-pointer"
+                    className="px-5 py-3 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs rounded-xl shadow-xs transition flex items-center gap-1.5 cursor-pointer whitespace-nowrap"
                   >
                     <Phone className="w-4 h-4" />
                     <span>WhatsApp Quote ({WHATSAPP_NUM})</span>
@@ -228,46 +238,64 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ initialService = 'di
             transition={{ duration: 0.2 }}
             className="space-y-10"
           >
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
               <div className="lg:col-span-7 space-y-4">
-                <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-stone-900">
-                  Custom Patches &amp; Emblems Manufacturing
+                <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-stone-900 text-balance">
+                  Custom Patches for Uniforms, Brands, Hats &amp; Jackets
                 </h2>
                 <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
-                  We engineer high-durability custom patches for tactical teams, corporate brands, motorcycle clubs, and apparel lines. Available with heavy merrowed borders, laser-cut satin edges, and multiple backing options.
+                  Drawing on 10+ years of custom patch digitizing and production experience, we craft durable patches for businesses, sports teams, tactical units, motorcycle clubs, and streetwear labels. Every order includes a digital proof before production.
                 </p>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-                  <div className="p-4 bg-white rounded-2xl border border-stone-200 shadow-xs space-y-1.5">
-                    <h4 className="font-bold text-xs text-stone-900">Merrowed Embroidered Patches</h4>
-                    <p className="text-[11px] text-stone-500">
-                      Classic overlocked outer border for standard geometric shapes (circles, shields, rectangles).
-                    </p>
-                  </div>
-
-                  <div className="p-4 bg-white rounded-2xl border border-stone-200 shadow-xs space-y-1.5">
-                    <h4 className="font-bold text-xs text-stone-900">Tactical Velcro &amp; 3D PVC</h4>
-                    <p className="text-[11px] text-stone-500">
-                      Mil-spec hook-and-loop Velcro backing for uniform duty vests, bags, and tactical jackets.
-                    </p>
-                  </div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 pt-2">
+                  {[
+                    {
+                      title: 'Embroidered Patches',
+                      desc: 'Classic raised thread stitching on heavy twill with 50% to 100% stitch coverage.'
+                    },
+                    {
+                      title: '3D PVC & Tactical Patches',
+                      desc: 'Waterproof molded rubber relief built for outdoor gear, bags, and duty uniforms.'
+                    },
+                    {
+                      title: 'Laser-Engraved Leather',
+                      desc: 'Genuine and faux leather patches cleanly etched for caps, beanies, and denim.'
+                    },
+                    {
+                      title: 'Chenille Varsity Patches',
+                      desc: 'Plush looped wool texture on felt backing for letterman jackets and hoodies.'
+                    },
+                    {
+                      title: 'Woven Patches',
+                      desc: 'Tight high-resolution thread weave ideal for small lettering and fine crests.'
+                    },
+                    {
+                      title: 'Sublimated Printed Patches',
+                      desc: 'Photo-quality full-color prints and smooth gradients with stitched edges.'
+                    }
+                  ].map((item) => (
+                    <div key={item.title} className="p-4 bg-white rounded-2xl border border-stone-200 shadow-xs space-y-1.5">
+                      <h3 className="font-bold text-xs text-stone-900">{item.title}</h3>
+                      <p className="text-[11px] text-stone-500 leading-relaxed">{item.desc}</p>
+                    </div>
+                  ))}
                 </div>
 
                 <div className="flex flex-wrap items-center gap-3 pt-2">
                   <button
                     type="button"
-                    onClick={() => onNavigate('custom-quote')}
-                    className="px-6 py-3 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs rounded-xl shadow-md transition flex items-center gap-2 cursor-pointer"
+                    onClick={() => onNavigate('custom-quote', 'digitizing')}
+                    className="px-6 py-3 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs rounded-xl shadow-md transition flex items-center gap-2 cursor-pointer whitespace-nowrap"
                   >
                     <Bookmark className="w-4 h-4" />
-                    <span>Get Custom Patch Quote</span>
+                    <span>Request Custom Patch Quote</span>
                   </button>
 
                   <a
-                    href={`${WHATSAPP_LINK}?text=${encodeURIComponent('Hi James! I am looking for custom embroidered/PVC patches. Can you give me pricing?')}`}
+                    href={`${WHATSAPP_LINK}?text=${encodeURIComponent('Hi James! I am looking for custom embroidered/PVC/leather patches. Can you give me pricing?')}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-5 py-3 bg-stone-900 hover:bg-stone-800 text-white font-bold text-xs rounded-xl shadow-xs transition flex items-center gap-1.5 cursor-pointer"
+                    className="px-5 py-3 bg-stone-900 hover:bg-stone-800 text-white font-bold text-xs rounded-xl shadow-xs transition flex items-center gap-1.5 cursor-pointer whitespace-nowrap"
                   >
                     <Phone className="w-4 h-4 text-emerald-400" />
                     <span>WhatsApp Patch Desk</span>
@@ -276,27 +304,27 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ initialService = 'di
               </div>
 
               <div className="lg:col-span-5 bg-stone-900 text-white p-6 rounded-3xl border border-stone-800 shadow-xl space-y-4">
-                <h3 className="font-bold text-sm text-emerald-400">Patch Specifications &amp; Backings</h3>
+                <h3 className="font-bold text-sm text-emerald-400">Custom Patch Backings &amp; Border Finishes</h3>
                 <div className="space-y-2 text-xs">
-                  <div className="flex justify-between p-2.5 bg-stone-950 rounded-xl border border-stone-800">
-                    <span>Backing Types</span>
-                    <span className="font-mono font-bold text-emerald-400">Iron-on / Velcro / Sew-on</span>
+                  <div className="flex justify-between gap-3 p-2.5 bg-stone-950 rounded-xl border border-stone-800">
+                    <span className="text-stone-300">Backing Options</span>
+                    <span className="font-mono font-bold text-emerald-400 text-right">Iron-On · Velcro · Sew-On · Adhesive</span>
                   </div>
-                  <div className="flex justify-between p-2.5 bg-stone-950 rounded-xl border border-stone-800">
-                    <span>Border Finishes</span>
-                    <span className="font-mono font-bold text-emerald-400">Merrowed / Laser Cut</span>
+                  <div className="flex justify-between gap-3 p-2.5 bg-stone-950 rounded-xl border border-stone-800">
+                    <span className="text-stone-300">Border Styles</span>
+                    <span className="font-mono font-bold text-emerald-400 text-right">Merrowed · Laser-Cut Satin</span>
                   </div>
-                  <div className="flex justify-between p-2.5 bg-stone-950 rounded-xl border border-stone-800">
-                    <span>Materials</span>
-                    <span className="font-mono font-bold text-emerald-400">Twill / Leather / 3D PVC</span>
+                  <div className="flex justify-between gap-3 p-2.5 bg-stone-950 rounded-xl border border-stone-800">
+                    <span className="text-stone-300">Materials</span>
+                    <span className="font-mono font-bold text-emerald-400 text-right">Twill · PVC · Leather · Chenille</span>
                   </div>
-                  <div className="flex justify-between p-2.5 bg-stone-950 rounded-xl border border-stone-800">
-                    <span>Minimum Quantity</span>
-                    <span className="font-mono font-bold text-amber-400">Digitizing File or Bulk Units</span>
+                  <div className="flex justify-between gap-3 p-2.5 bg-stone-950 rounded-xl border border-stone-800">
+                    <span className="text-stone-300">Order Options</span>
+                    <span className="font-mono font-bold text-amber-400 text-right">Digitizing File or Physical Patches</span>
                   </div>
                 </div>
-                <div className="text-[11px] text-stone-400">
-                  Full artwork proof with stitch-out simulation and laser-cut outline provided before production.
+                <div className="text-[11px] text-stone-400 leading-relaxed">
+                  Every custom patch order includes artwork cleanup, size matching, backing recommendation, and a digital stitch proof for approval.
                 </div>
               </div>
             </div>
@@ -341,8 +369,8 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ initialService = 'di
                 <div className="flex flex-wrap items-center gap-3 pt-2">
                   <button
                     type="button"
-                    onClick={() => onNavigate('custom-quote')}
-                    className="px-6 py-3 bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs rounded-xl shadow-md transition flex items-center gap-2 cursor-pointer"
+                    onClick={() => onNavigate('custom-quote', 'vector')}
+                    className="px-6 py-3 bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs rounded-xl shadow-md transition flex items-center gap-2 cursor-pointer whitespace-nowrap"
                   >
                     <Layers className="w-4 h-4" />
                     <span>Request Vector Redraw</span>
@@ -352,7 +380,7 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ initialService = 'di
                     href={`${WHATSAPP_LINK}?text=${encodeURIComponent('Hi James! I have a graphic to convert to vector.')}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-5 py-3 bg-stone-900 hover:bg-stone-800 text-white font-bold text-xs rounded-xl shadow-xs transition flex items-center gap-1.5 cursor-pointer"
+                    className="px-5 py-3 bg-stone-900 hover:bg-stone-800 text-white font-bold text-xs rounded-xl shadow-xs transition flex items-center gap-1.5 cursor-pointer whitespace-nowrap"
                   >
                     <Phone className="w-4 h-4 text-blue-400" />
                     <span>WhatsApp Art Desk</span>
@@ -427,8 +455,8 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ initialService = 'di
                 <div className="flex flex-wrap items-center gap-3 pt-2">
                   <button
                     type="button"
-                    onClick={() => onNavigate('custom-quote')}
-                    className="px-6 py-3 bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs rounded-xl shadow-md transition flex items-center gap-2 cursor-pointer"
+                    onClick={() => onNavigate('custom-quote', 'color_separation')}
+                    className="px-6 py-3 bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs rounded-xl shadow-md transition flex items-center gap-2 cursor-pointer whitespace-nowrap"
                   >
                     <Palette className="w-4 h-4" />
                     <span>Request Color Separation</span>
@@ -438,7 +466,7 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ initialService = 'di
                     href={`${WHATSAPP_LINK}?text=${encodeURIComponent('Hi James! I need film color separations for screen printing.')}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-5 py-3 bg-stone-900 hover:bg-stone-800 text-white font-bold text-xs rounded-xl shadow-xs transition flex items-center gap-1.5 cursor-pointer"
+                    className="px-5 py-3 bg-stone-900 hover:bg-stone-800 text-white font-bold text-xs rounded-xl shadow-xs transition flex items-center gap-1.5 cursor-pointer whitespace-nowrap"
                   >
                     <Phone className="w-4 h-4 text-purple-400" />
                     <span>WhatsApp Film Desk</span>

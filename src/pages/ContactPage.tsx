@@ -106,27 +106,27 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
   const faqs = [
     {
       q: 'What turnaround speeds do you offer for custom embroidery digitizing?',
-      a: 'We offer standard 24-hour delivery on all jobs, as well as an expedited 4-hour emergency rush service for time-sensitive production deadlines. Every file is stitch-tested on our multi-head machines before release.'
+      a: 'With 10+ years of production experience, we deliver standard embroidery digitizing within 24 hours and offer 4-hour rush service for urgent deadlines. Every file is tested on multi-head machines before release.'
     },
     {
-      q: 'Do you create custom embroidered, PVC, and Velcro patch designs?',
-      a: 'Yes! We specialize in custom patch designs including laser cut borders, merrowed edge frames, PVC rubber patches, and Velcro hook-and-loop backing digitizing with complete border density compensation.'
+      q: 'What types of custom patches and backings do you offer?',
+      a: 'We produce custom embroidered, 3D PVC, laser-engraved leather, chenille varsity, woven, and sublimated patches with merrowed or laser-cut borders and iron-on, Velcro hook-and-loop, sew-on, or peel-and-stick backings.'
     },
     {
       q: 'What file formats will I receive with my order?',
-      a: 'You will receive production-ready machine embroidery files in your preferred format (Tajima .DST, Brother .PES, Melco .EXP, Janome .JEF, Husqvarna .HUS, Pfaff .VP3, Wilcom .EMB) plus a comprehensive PDF production worksheet with stitch count, color sequences, and Madeira thread codes.'
+      a: 'You receive production-ready machine embroidery files in your preferred format (Tajima .DST, Brother .PES, Melco .EXP, Janome .JEF, Husqvarna .HUS, Pfaff .VP3, Wilcom .EMB) plus a PDF production worksheet with stitch counts and thread sequences.'
     },
     {
       q: 'How do you test and ensure 3D puff embroidery quality?',
-      a: 'We calibrate 3D puff designs specifically for 3mm EVA foam with dual-layer capped underlays, high stitch density (0.18mm-0.22mm), and clean cut-ins so foam never pokes through or creates ragged edges.'
+      a: 'We calibrate 3D puff designs specifically for 3mm EVA foam with dual-layer capped underlays, high stitch density, and clean column ends so foam shears cleanly without poking through.'
     },
     {
-      q: 'Can you vectorize low-resolution images or phone photos?',
-      a: 'Yes! Our vector art conversion team hand-traces bitmap, JPEG, and PNG images into razor-sharp, scale-independent vector artwork (.AI, .EPS, .SVG, .PDF) with clean closed paths, no overlapping nodes, and separated spot color layers.'
+      q: 'Can you convert low-resolution images or sketches to vector art?',
+      a: 'Yes. Our illustrators manually trace raster logos, JPGs, and phone photos into scalable vector artwork (.AI, .EPS, .SVG, .PDF) with clean Bezier paths and Pantone spot color layers.'
     },
     {
       q: 'What is your policy on revisions and edits?',
-      a: 'We offer 100% free minor edits and density adjustments until the design runs seamlessly without thread breaks on your specific embroidery machine and garment fabric.'
+      a: 'We include free minor edits and density adjustments until your file runs cleanly without thread breaks on your target machine and fabric.'
     }
   ];
 
@@ -150,15 +150,14 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
           </div>
         </div>
 
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-800 text-xs font-bold">
-          <Sparkles className="w-3.5 h-3.5 text-amber-600" />
-          <span>Direct Contact &amp; 24/7 Studio Support</span>
+        <div className="text-xs font-bold text-amber-700">
+          10+ Years Experience · Direct Studio Support
         </div>
-        <h1 className="font-display text-3xl sm:text-5xl font-extrabold text-stone-900 tracking-tight">
+        <h1 className="font-display text-3xl sm:text-5xl font-extrabold text-stone-900 tracking-tight text-balance">
           Get in Touch with <span className="text-amber-700">The Aurora Custom Digitizers</span>
         </h1>
         <p className="text-sm sm:text-base text-stone-600 leading-relaxed">
-          Need an instant embroidery digitizing quote, custom patch design, 4-hour rush turnaround, or vector conversion? Contact master digitizer James directly via WhatsApp, Instagram, or email.
+          Need a custom embroidery digitizing quote, custom embroidered or PVC patches, 4-hour rush turnaround, or vector art conversion? Contact master digitizer James directly via WhatsApp, email, or the form below.
         </p>
       </div>
 

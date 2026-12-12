@@ -1,15 +1,30 @@
+import 'dotenv/config';
 import express from 'express';
 import path from 'path';
 import fs from 'fs';
-import { fileURLToPath } from 'url';
 import multer from 'multer';
 import { db } from './server/db.js';
 
+function resolveAppRoot(): string {
+  if (typeof __dirname !== 'undefined') {
+    const parentDir = path.resolve(__dirname, '..');
+    if (fs.existsSync(path.join(parentDir, 'package.json'))) {
+      return parentDir;
+    }
+    if (fs.existsSync(path.join(__dirname, 'package.json'))) {
+      return __dirname;
+    }
+  }
+  return process.cwd();
+}
+
+const APP_ROOT = resolveAppRoot();
 const app = express();
+app.set('trust proxy', 1);
 const PORT = process.env.PORT || 3000;
 
 // Resolve directories
-const UPLOADS_DIR = path.join(process.cwd(), 'uploads');
+const UPLOADS_DIR = path.join(APP_ROOT, 'uploads');
 if (!fs.existsSync(UPLOADS_DIR)) {
   fs.mkdirSync(UPLOADS_DIR, { recursive: true });
 }
@@ -433,18 +448,21 @@ async function startServer() {
     });
     app.use(vite.middlewares);
   } else {
-    const assetsImagesPath = path.join(process.cwd(), 'src', 'assets', 'images');
+    const assetsImagesPath = path.join(APP_ROOT, 'src', 'assets', 'images');
     if (fs.existsSync(assetsImagesPath)) {
       app.use('/src/assets/images', express.static(assetsImagesPath));
     }
 
-    const distPath = fs.existsSync(path.join(process.cwd(), 'dist', 'index.html'))
-      ? path.join(process.cwd(), 'dist')
-      : fs.existsSync(path.join(__dirname, 'index.html'))
+    const distPath = fs.existsSync(path.join(APP_ROOT, 'dist', 'index.html'))
+      ? path.join(APP_ROOT, 'dist')
+      : typeof __dirname !== 'undefined' && fs.existsSync(path.join(__dirname, 'index.html'))
       ? __dirname
-      : path.join(process.cwd());
+      : APP_ROOT;
     app.use(express.static(distPath));
     app.get('*', (req, res) => {
+      if (req.path.startsWith('/api/')) {
+        return res.status(404).json({ error: 'API endpoint not found' });
+      }
       res.sendFile(path.join(distPath, 'index.html'));
     });
   }

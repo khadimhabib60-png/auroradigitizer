@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { useAuth } from '../context/AuthContext';
 import { useNotification } from '../context/NotificationContext';
 import { api } from '../services/api';
@@ -35,6 +35,10 @@ export const CustomQuotePage: React.FC<CustomQuotePageProps> = ({ initialService
 
   // Form State
   const [serviceType, setServiceType] = useState<ServiceType>(initialService);
+
+  useEffect(() => {
+    setServiceType(initialService);
+  }, [initialService]);
   const [jobTitle, setJobTitle] = useState('');
   const [placement, setPlacement] = useState('Left Chest');
   const [width, setWidth] = useState('3.5');
@@ -196,15 +200,14 @@ export const CustomQuotePage: React.FC<CustomQuotePageProps> = ({ initialService
           </div>
         </div>
 
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 text-amber-900 border border-amber-300/60 text-xs font-bold">
-          <Sparkles className="w-3.5 h-3.5 text-amber-700" />
-          <span>The Aurora Custom Digitizers • 4-Hour Rush Available</span>
+        <div className="text-[11px] font-bold uppercase tracking-wider text-amber-800">
+          10+ Years Experience · 4-Hour Rush Available
         </div>
-        <h1 className="font-display text-3xl sm:text-4xl font-extrabold text-stone-900">
-          Request Custom Artwork &amp; Digitizing Quote
+        <h1 className="font-display text-3xl sm:text-4xl font-extrabold text-stone-900 text-balance">
+          Request Custom Patch, Digitizing &amp; Vector Quote
         </h1>
         <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
-          Upload your logo, sketch, or graphic. Our master digitizers evaluate fabric density, stitch sequences, and pull compensation to deliver flawless machine files.
+          Upload your logo, patch artwork, or sketch. Backed by over 10 years of production experience, our digitizers evaluate fabric density, patch backing, and pull compensation for clean results.
         </p>
 
         {/* WhatsApp Direct Option */}

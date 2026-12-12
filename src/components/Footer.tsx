@@ -80,9 +80,9 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <Award className="w-6 h-6" />
             </div>
             <div>
-              <h4 className="text-sm font-bold text-white">USA Master Digitizers</h4>
+              <h4 className="text-sm font-bold text-white">10+ Years Experience</h4>
               <p className="text-xs text-stone-400 mt-1">
-                Native English communication, Dallas TX production facility, over 50,000 designs created.
+                Over a decade of commercial embroidery digitizing, custom patch crafting, and vector conversion.
               </p>
             </div>
           </div>
@@ -94,7 +94,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             <div>
               <h4 className="text-sm font-bold text-white">Custom Patches &amp; Zero Breaks</h4>
               <p className="text-xs text-stone-400 mt-1">
-                Optimized pull compensation, pathing, and trim commands to maximize machine speed.
+                Embroidered, PVC, leather, and chenille patches plus DST/PES files tuned for clean machine runs.
               </p>
             </div>
           </div>
@@ -123,7 +123,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               </div>
             </div>
             <p className="text-xs text-stone-400 leading-relaxed max-w-sm">
-              The Aurora Custom Digitizers is your premier contract embroidery digitizing, custom patch designer, 3D puff hat specialist, vector art redraw, and apparel customizer. 100% stitch-tested files with guaranteed machine compatibility.
+              Backed by 10+ years of experience, The Aurora Custom Digitizers provides machine-tested embroidery digitizing (DST, PES, EXP), custom embroidered, PVC, leather, and chenille patches, vector redraws, and screenprint color separations.
             </p>
             <div className="text-xs text-stone-300 space-y-2 pt-1">
               <div className="flex items-center gap-2">
@@ -164,7 +164,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 </a>
               </div>
               <div className="text-stone-400 pt-1">
-                ⚡ <strong>Speed:</strong> Standard 24h &amp; 4-Hour Rush Delivery available 7 days a week.
+                <strong>Turnaround:</strong> 24-hour standard and 4-hour rush delivery 7 days a week.
               </div>
             </div>
           </div>
@@ -183,7 +183,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                   }}
                   className="hover:text-amber-400 transition text-amber-400 font-bold flex items-center gap-1 cursor-pointer"
                 >
-                  <span>🪡 Embroidery &amp; Patch Gallery</span>
+                  <span>Embroidery &amp; Patch Gallery</span>
                 </button>
               </li>
               <li>
@@ -193,7 +193,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                   className="hover:text-emerald-400 transition font-semibold text-emerald-300 flex items-center gap-1 cursor-pointer"
                 >
                   <Bookmark className="w-3 h-3" />
-                  <span>Custom Patches Designs</span>
+                  <span>Custom Patches</span>
                 </button>
               </li>
               <li>
@@ -208,7 +208,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <li>
                 <button
                   type="button"
-                  onClick={() => onNavigate('services', '3d_puff')}
+                  onClick={() => onNavigate('services', 'digitizing')}
                   className="hover:text-amber-400 transition cursor-pointer"
                 >
                   3D High Puff Cap Digitizing
@@ -238,7 +238,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                   onClick={() => onNavigate('custom-quote')}
                   className="hover:text-amber-400 transition font-semibold text-amber-500 cursor-pointer"
                 >
-                  ⚡ Submit Artwork Quote
+                  Request Custom Quote
                 </button>
               </li>
             </ul>
@@ -333,7 +333,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           </div>
 
           <div className="flex flex-wrap items-center gap-3">
-            <span className="text-[11px] text-stone-400">Fast Turnaround • 100% Stitch Tested • Custom Patches •</span>
+            <span className="text-[11px] text-stone-400">10+ Years Experience · 100% Stitch Tested · Custom Patches</span>
             <a
               href="https://wa.me/923172868938"
               target="_blank"

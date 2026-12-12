@@ -62,9 +62,9 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
   const heroShowcaseDesigns = [
     {
       title: '3D Puff Snapback Cap Embroidery',
-      category: '🧢 3D Puff Cap',
+      category: '3D Puff Cap',
       badge: '3D High Relief',
-      badgeColor: 'text-amber-400 bg-amber-500/15 border-amber-500/30',
+      badgeColor: 'text-amber-300',
       stitches: '18,500 Stitches',
       dims: '4.5" × 2.2"',
       colors: 5,
@@ -75,22 +75,22 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
     },
     {
       title: 'Custom Merrowed Patches Stack',
-      category: '🏷️ Custom Patches',
+      category: 'Custom Patches',
       badge: 'Merrowed Border',
-      badgeColor: 'text-emerald-400 bg-emerald-500/15 border-emerald-500/30',
+      badgeColor: 'text-emerald-300',
       stitches: '24,200 Stitches',
       dims: '3.5" × 3.5"',
       colors: 5,
       turnaround: '4h',
       image: customPatchesStackImg,
-      desc: '100% full stitch coverage with reinforced laser-cut guide lines, hook-and-loop Velcro backings, and classic thick merrowed borders.',
+      desc: '100% full stitch coverage with clean laser-cut outlines, Velcro hook-and-loop or iron-on backings, and thick merrowed borders.',
       sampleId: 'aurora-sample-3'
     },
     {
       title: 'Vintage American Eagle (Jacket Back)',
-      category: '🧥 Jacket Back',
+      category: 'Jacket Back',
       badge: 'Masterclass Back',
-      badgeColor: 'text-purple-400 bg-purple-500/15 border-purple-500/30',
+      badgeColor: 'text-stone-300',
       stitches: '78,500 Stitches',
       dims: '11.5" × 13.0"',
       colors: 12,
@@ -101,35 +101,35 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
     },
     {
       title: 'Apex Tactical K9 Division Patch',
-      category: '🎖️ Tactical Morale',
+      category: 'Tactical Morale',
       badge: 'Mil-Spec Patch',
-      badgeColor: 'text-emerald-400 bg-emerald-500/15 border-emerald-500/30',
+      badgeColor: 'text-emerald-300',
       stitches: '22,800 Stitches',
       dims: '3.5" × 3.5"',
       colors: 5,
       turnaround: '4h',
       image: tacticalK9PatchImg,
-      desc: 'Tactical matte finish thread with reinforced laser cut edges, heavy merrowed border, and mil-spec hook-and-loop Velcro.',
+      desc: 'Tactical matte finish thread with reinforced laser-cut edges, heavy merrowed border, and mil-spec hook-and-loop Velcro.',
       sampleId: 'aurora-sample-3'
     },
     {
       title: 'Royal Crest Gold Metallic Emblem',
-      category: '✨ Gold Metallic',
+      category: 'Gold Metallic',
       badge: 'Luxury Crest',
-      badgeColor: 'text-amber-400 bg-amber-500/15 border-amber-500/30',
+      badgeColor: 'text-amber-300',
       stitches: '19,400 Stitches',
       dims: '3.8" × 4.2"',
       colors: 5,
       turnaround: '24h',
       image: vintageCrestGoldImg,
-      desc: 'Luxury FS #40 metallic thread calibrated to eliminate looping and breakage, with crisp filigree relief for blazers and velvet.',
+      desc: 'FS #40 metallic thread calibrated to eliminate looping and breakage, with crisp filigree relief for blazers and velvet.',
       sampleId: 'aurora-sample-4'
     },
     {
       title: 'Varsity Athletics Tackle Twill Appliqué',
-      category: '🏈 Tackle Twill',
+      category: 'Tackle Twill',
       badge: 'Varsity Cut',
-      badgeColor: 'text-blue-400 bg-blue-500/15 border-blue-500/30',
+      badgeColor: 'text-sky-300',
       stitches: '14,200 Stitches',
       dims: '10.5" × 4.8"',
       colors: 3,
@@ -140,9 +140,9 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
     },
     {
       title: 'Cyberpunk Neon Tiger (3D Puff Hat)',
-      category: '🐯 3D Neon Tiger',
+      category: '3D Neon Tiger',
       badge: '3D High Relief',
-      badgeColor: 'text-amber-400 bg-amber-500/15 border-amber-500/30',
+      badgeColor: 'text-amber-300',
       stitches: '16,420 Stitches',
       dims: '4.8" × 2.4"',
       colors: 4,
@@ -153,9 +153,9 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
     },
     {
       title: 'Left Chest Sport & Corporate Polo',
-      category: '👕 Left Chest Polo',
+      category: 'Left Chest Polo',
       badge: 'Anti-Pucker',
-      badgeColor: 'text-cyan-400 bg-cyan-500/15 border-cyan-500/30',
+      badgeColor: 'text-cyan-300',
       stitches: '8,900 Stitches',
       dims: '3.6" × 1.8"',
       colors: 5,
@@ -166,9 +166,9 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
     },
     {
       title: 'Heavyweight Streetwear French Terry Hoodie',
-      category: '🧥 French Terry Hoodie',
+      category: 'French Terry Hoodie',
       badge: 'Streetwear Apparel',
-      badgeColor: 'text-stone-300 bg-stone-500/15 border-stone-500/30',
+      badgeColor: 'text-stone-300',
       stitches: '31,500 Stitches',
       dims: '9.5" × 8.0"',
       colors: 5,
@@ -179,9 +179,9 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
     },
     {
       title: 'Vector Art & Screenprint Color Separation',
-      category: '🎨 Vector Redraw',
+      category: 'Vector Redraw',
       badge: 'Vector & Film',
-      badgeColor: 'text-purple-400 bg-purple-500/15 border-purple-500/30',
+      badgeColor: 'text-sky-300',
       stitches: 'Vector / Halftones',
       dims: 'Infinite Scalability',
       colors: 5,
@@ -284,29 +284,31 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
             <motion.div
               initial={{ opacity: 0, x: -20 }}
               animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.4 }}
+              transition={{ duration: 0.35 }}
               className="lg:col-span-7 space-y-6"
             >
-              <div className="flex flex-wrap items-center gap-3">
-                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-stone-900 border border-amber-500/40 text-amber-300 text-xs font-bold shadow-md">
-                  <div className="w-5 h-5 rounded-full overflow-hidden border border-amber-400 shrink-0">
-                    <img
-                      src={auroraOfficialLogo}
-                      alt="The Aurora Crest"
-                      referrerPolicy="no-referrer"
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                  <span>The Aurora Custom Digitizers • 100% Machine-Tested Files</span>
+              <div className="flex items-center gap-3 text-xs font-semibold text-amber-300">
+                <div className="w-6 h-6 rounded-full overflow-hidden border border-amber-400/70 shrink-0">
+                  <img
+                    src={auroraOfficialLogo}
+                    alt="The Aurora Custom Digitizers Crest"
+                    referrerPolicy="no-referrer"
+                    className="w-full h-full object-cover"
+                  />
                 </div>
+                <span>The Aurora Custom Digitizers</span>
+                <span aria-hidden="true" className="text-stone-600">·</span>
+                <span className="text-stone-300">10+ Years Experience</span>
+                <span aria-hidden="true" className="text-stone-600">·</span>
+                <span className="text-emerald-300">100% Machine-Tested</span>
               </div>
 
-              <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.08] text-white">
-                Master <span className="text-amber-400">Embroidery Digitizing</span>, Custom Patches &amp; Vector Art.
+              <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.08] text-white text-balance">
+                Custom <span className="text-amber-400">Embroidery Digitizing</span>, Custom Patches &amp; Vector Art.
               </h1>
 
               <p className="text-stone-300 text-base sm:text-lg leading-relaxed max-w-2xl font-normal">
-                Specialized in 3D high puff caps, custom merrowed patches, high-density left-chest logos, and razor-sharp vector redraws. Every file is pre-tested on commercial multi-head machines for zero thread breaks.
+                Backed by 10+ years of hands-on embroidery and patch craftsmanship, we convert logos into clean DST and PES stitch files, craft embroidered, PVC, leather, and chenille patches, and deliver print-ready vector art with zero thread breaks.
               </p>
 
               {/* CTAs */}
@@ -314,10 +316,10 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                 <button
                   type="button"
                   onClick={() => onNavigate('custom-quote')}
-                  className="px-6 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 font-black text-sm shadow-xl hover:shadow-amber-500/25 transition flex items-center gap-2 cursor-pointer"
+                  className="px-6 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 font-black text-sm shadow-lg transition flex items-center gap-2 cursor-pointer whitespace-nowrap shrink-0"
                 >
                   <Scissors className="w-4 h-4" />
-                  <span>Request Custom Job Quote</span>
+                  <span>Request Custom Quote</span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
 
@@ -325,50 +327,47 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                   href={`${WHATSAPP_LINK}?text=${encodeURIComponent('Hi The Aurora Custom Digitizers! I would like to get a digitizing or custom patch quote.')}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-5 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm shadow-lg transition flex items-center gap-2 cursor-pointer"
+                  className="px-5 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm shadow-lg transition flex items-center gap-2 cursor-pointer whitespace-nowrap shrink-0"
                 >
                   <Phone className="w-4 h-4" />
                   <span>WhatsApp: {WHATSAPP_NUM}</span>
                 </a>
 
-                <a
-                  href={INSTAGRAM_LINK}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="px-4 py-3.5 rounded-xl bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-500 hover:to-purple-500 text-white font-semibold text-sm shadow-md transition flex items-center gap-2 cursor-pointer"
+                <button
+                  type="button"
+                  onClick={() => onNavigate('services', 'patches')}
+                  className="px-4 py-3.5 rounded-xl bg-stone-900 hover:bg-stone-800 border border-stone-700 text-stone-200 font-semibold text-sm transition flex items-center gap-2 cursor-pointer whitespace-nowrap shrink-0"
                 >
-                  <Instagram className="w-4 h-4" />
-                  <span>@james.theauroracd</span>
-                </a>
+                  <Bookmark className="w-4 h-4 text-amber-400" />
+                  <span>Custom Patches</span>
+                </button>
               </div>
 
               {/* Trust micro-stats */}
               <div className="grid grid-cols-3 gap-4 pt-6 border-t border-stone-800 text-left">
                 <div>
-                  <div className="font-display text-2xl font-black text-amber-400 font-mono">25+</div>
-                  <div className="text-xs text-stone-400 mt-0.5">Tested Stitch Designs</div>
+                  <div className="font-display text-2xl font-black text-amber-400 font-mono tabular-nums">10+ Years</div>
+                  <div className="text-xs text-stone-400 mt-0.5">Digitizing &amp; Patch Craft</div>
                 </div>
                 <div>
-                  <div className="font-display text-2xl font-black text-white font-mono">4h / 24h</div>
-                  <div className="text-xs text-stone-400 mt-0.5">Rush &amp; Standard Speed</div>
+                  <div className="font-display text-2xl font-black text-white font-mono tabular-nums">4h / 24h</div>
+                  <div className="text-xs text-stone-400 mt-0.5">Rush &amp; Standard Delivery</div>
                 </div>
                 <div>
-                  <div className="font-display text-2xl font-black text-emerald-400 font-mono">100%</div>
-                  <div className="text-xs text-stone-400 mt-0.5">Test Sewn Guarantee</div>
+                  <div className="font-display text-2xl font-black text-emerald-400 font-mono tabular-nums">100%</div>
+                  <div className="text-xs text-stone-400 mt-0.5">Test-Sewn Guarantee</div>
                 </div>
               </div>
             </motion.div>
 
             {/* Right Hero Visual Card with Real Design Showcase */}
             <motion.div
-              initial={{ opacity: 0, scale: 0.95 }}
+              initial={{ opacity: 0, scale: 0.96 }}
               animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.4, delay: 0.1 }}
+              transition={{ duration: 0.35, delay: 0.08 }}
               className="lg:col-span-5 flex justify-center"
             >
               <div className="w-full max-w-md bg-stone-900 rounded-3xl border border-stone-800 p-5 sm:p-6 shadow-2xl space-y-5 relative overflow-hidden group">
-                <div className="absolute top-0 right-0 w-48 h-48 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
-
                 {/* Quick Design Switcher Tabs */}
                 <div className="flex items-center gap-1.5 p-1 bg-stone-950/80 rounded-xl border border-stone-800 overflow-x-auto scrollbar-none">
                   {heroShowcaseDesigns.map((des, idx) => (
@@ -376,7 +375,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                       key={idx}
                       type="button"
                       onClick={() => setHeroDesignIdx(idx)}
-                      className={`flex-1 py-1.5 px-2 rounded-lg text-[11px] font-bold whitespace-nowrap transition-all cursor-pointer ${
+                      className={`flex-1 py-1.5 px-2.5 rounded-lg text-[11px] font-bold whitespace-nowrap shrink-0 transition-all cursor-pointer ${
                         heroDesignIdx === idx
                           ? 'bg-amber-500 text-stone-950 shadow-sm'
                           : 'text-stone-400 hover:text-white hover:bg-stone-800/60'
@@ -411,29 +410,28 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
 
                 {/* Information and Action Links */}
                 <div className="space-y-3">
-                  <div className="flex items-center justify-between">
-                    <span className={`text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-md border ${heroShowcaseDesigns[heroDesignIdx].badgeColor}`}>
+                  <div className="flex items-center justify-between text-xs">
+                    <span className={`font-bold ${heroShowcaseDesigns[heroDesignIdx].badgeColor}`}>
                       {heroShowcaseDesigns[heroDesignIdx].badge}
                     </span>
-                    <span className="text-xs text-emerald-400 font-semibold flex items-center gap-1">
-                      <ShieldCheck className="w-3.5 h-3.5" /> 100% Pre-Tested Sewout
+                    <span className="text-emerald-400 font-semibold flex items-center gap-1">
+                      <ShieldCheck className="w-3.5 h-3.5" /> Pre-Tested Sewout
                     </span>
                   </div>
 
-                  <h3 className="font-display font-bold text-lg text-white">
+                  <h2 className="font-display font-bold text-lg text-white">
                     {heroShowcaseDesigns[heroDesignIdx].title}
-                  </h3>
+                  </h2>
                   <p className="text-xs text-stone-400 leading-relaxed">
                     {heroShowcaseDesigns[heroDesignIdx].desc}
                   </p>
 
-                  {/* 5 Colors • Turnaround: 4h spec pill */}
+                  {/* Colors & Turnaround */}
                   <div className="flex items-center justify-between text-xs py-2 px-3 rounded-xl bg-stone-950 border border-stone-800 font-mono">
-                    <div className="flex items-center gap-1.5 text-stone-300">
-                      <span className="w-2 h-2 rounded-full bg-amber-500 inline-block" />
-                      <span className="text-white font-bold">{heroShowcaseDesigns[heroDesignIdx].colors}</span> Colors
+                    <div className="text-stone-300">
+                      <span className="text-white font-bold tabular-nums">{heroShowcaseDesigns[heroDesignIdx].colors}</span> Colors
                     </div>
-                    <span className="text-stone-700">•</span>
+                    <span aria-hidden="true" className="text-stone-700">·</span>
                     <div className="text-stone-300">
                       Turnaround: <span className="text-amber-400 font-bold">{heroShowcaseDesigns[heroDesignIdx].turnaround}</span>
                     </div>
@@ -446,7 +444,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                         const sample = AURORA_SAMPLES.find(s => s.id === heroShowcaseDesigns[heroDesignIdx].sampleId);
                         if (sample) handleInspect(sample);
                       }}
-                      className="py-2.5 px-3 rounded-xl bg-stone-800 hover:bg-stone-700 text-stone-200 text-xs font-semibold flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
+                      className="py-2.5 px-3 rounded-xl bg-stone-800 hover:bg-stone-700 text-stone-200 text-xs font-semibold flex items-center justify-center gap-1.5 transition-colors cursor-pointer whitespace-nowrap"
                     >
                       <Eye className="w-3.5 h-3.5 text-amber-400" />
                       <span>Inspect Specs</span>
@@ -456,7 +454,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                       href={`${WHATSAPP_LINK}?text=${encodeURIComponent(`Hi James! I am looking at your design "${heroShowcaseDesigns[heroDesignIdx].title}" on your website. Can I get a quote for a similar custom job?`)}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold flex items-center justify-center gap-1.5 transition-colors shadow-md shadow-emerald-950/40 cursor-pointer"
+                      className="py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold flex items-center justify-center gap-1.5 transition-colors cursor-pointer whitespace-nowrap"
                     >
                       <MessageCircle className="w-3.5 h-3.5" />
                       <span>WhatsApp Quote</span>
@@ -469,114 +467,23 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
         </div>
       </section>
 
-      {/* 2. CUSTOM PATCHES DESIGNS HIGHLIGHT SECTION */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-        <div className="bg-gradient-to-br from-stone-900 via-stone-900 to-stone-950 text-white rounded-3xl p-6 sm:p-10 border border-stone-800 shadow-xl space-y-8">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-stone-800 pb-6">
-            <div className="space-y-2 max-w-2xl">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 text-xs font-bold border border-emerald-500/30">
-                <Bookmark className="w-3.5 h-3.5 text-emerald-400" />
-                <span>Custom Patches &amp; Merrowed Emblems</span>
-              </div>
-              <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-                Custom Patches Designs &amp; Digitizing
-              </h2>
-              <p className="text-xs sm:text-sm text-stone-300 leading-relaxed">
-                Order custom embroidered patches, 3D PVC morale patches, leather laser engraved patches, and chenille varsity patches. Complete with laser cut borders and iron-on or Velcro hook-and-loop backings.
-              </p>
-            </div>
-
-            <div className="flex flex-wrap items-center gap-3">
-              <a
-                href={`${WHATSAPP_LINK}?text=${encodeURIComponent('Hi James! I need a quote for custom patch designs (Embroidered / PVC / Velcro).')}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs flex items-center gap-2 transition shadow-md cursor-pointer"
-              >
-                <Phone className="w-4 h-4" />
-                <span>Patch Quote on WhatsApp</span>
-              </a>
-
-              <button
-                type="button"
-                onClick={() => onNavigate('services', 'patches')}
-                className="px-4 py-3 rounded-xl bg-stone-800 hover:bg-stone-700 text-stone-200 font-bold text-xs flex items-center gap-1.5 transition cursor-pointer"
-              >
-                <span>View Patch Catalog</span>
-                <ChevronRight className="w-4 h-4" />
-              </button>
-            </div>
-          </div>
-
-          {/* Patch Type Grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {[
-              {
-                title: 'Embroidered & Merrowed',
-                desc: '100% high-density stitch coverage with classic thick merrowed border edge.',
-                badge: 'Most Popular',
-                color: 'text-amber-400 border-amber-500/30 bg-amber-500/10'
-              },
-              {
-                title: 'Tactical Velcro & PVC',
-                desc: 'Mil-spec hook-and-loop backing with water-resistant 3D relief rubber styling.',
-                badge: 'Tactical / Morale',
-                color: 'text-emerald-400 border-emerald-500/30 bg-emerald-500/10'
-              },
-              {
-                title: 'Laser Engraved Leather',
-                desc: 'Genuine & faux leather etched patches for beanies, hats, and heritage apparel.',
-                badge: 'Premium Luxury',
-                color: 'text-orange-400 border-orange-500/30 bg-orange-500/10'
-              },
-              {
-                title: 'Chenille Varsity Patches',
-                desc: 'Plush looped wool texture with felt backings for letterman jackets & streetwear.',
-                badge: 'Vintage Varsity',
-                color: 'text-purple-400 border-purple-500/30 bg-purple-500/10'
-              }
-            ].map((patch, idx) => (
-              <motion.div
-                key={idx}
-                whileHover={{ y: -3 }}
-                className="p-5 rounded-2xl bg-stone-950/80 border border-stone-800 space-y-3 flex flex-col justify-between"
-              >
-                <div className="space-y-2">
-                  <span className={`text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-md border ${patch.color} inline-block`}>
-                    {patch.badge}
-                  </span>
-                  <h4 className="font-bold text-base text-white">{patch.title}</h4>
-                  <p className="text-xs text-stone-400 leading-relaxed">{patch.desc}</p>
-                </div>
-                <a
-                  href={`${WHATSAPP_LINK}?text=${encodeURIComponent('Hi James! I need a quote for custom patch designs (Embroidered / PVC / Velcro).')}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-xs font-bold text-amber-400 hover:text-amber-300 flex items-center gap-1 pt-2 cursor-pointer"
-                >
-                  <span>Order Patches on WhatsApp</span>
-                  <ChevronRight className="w-3.5 h-3.5" />
-                </a>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 3. DESIGNED SAMPLES GALLERY */}
+      {/* 2. DESIGNED SAMPLES GALLERY */}
       <section id="samples-gallery-section" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 scroll-mt-24">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-stone-200 pb-6">
           <div className="space-y-2 max-w-2xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 text-amber-800 text-xs font-extrabold border border-amber-500/30">
-              <Sparkles className="w-3.5 h-3.5 text-amber-600" />
-              <span>Production Stitch Gallery • 25 Tested Designs</span>
+            <div className="text-xs font-bold text-amber-700 flex items-center gap-2">
+              <span>Production Stitch Portfolio</span>
+              <span aria-hidden="true">·</span>
+              <span>25 Tested Designs</span>
+              <span aria-hidden="true">·</span>
+              <span>10+ Years Craft</span>
             </div>
-            <h2 className="font-display text-3xl sm:text-4xl font-black text-stone-900 tracking-tight">
-              Explore Our Digitized Samples
+            <h2 className="font-display text-3xl sm:text-4xl font-black text-stone-900 tracking-tight text-balance">
+              Embroidery Digitizing &amp; Custom Patch Samples
             </h2>
             <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
-              Browse stitch counts, color sequences, and machine configurations. Click any card to inspect full technical specifications.
+              Review real stitch counts, color sequences, and patch finishes tested across commercial Tajima and Barudan machines. Click any sample to inspect specs.
             </p>
           </div>
 
@@ -585,42 +492,42 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
               href={`${WHATSAPP_LINK}?text=${encodeURIComponent('Hi James! I am browsing your digitized samples and would like a quote.')}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs flex items-center gap-2 transition shadow-xs cursor-pointer"
+              className="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs flex items-center gap-2 transition shadow-xs cursor-pointer whitespace-nowrap"
             >
               <Phone className="w-4 h-4" />
-              <span>Direct WhatsApp ({WHATSAPP_NUM})</span>
+              <span>WhatsApp ({WHATSAPP_NUM})</span>
             </a>
 
             <button
               type="button"
               onClick={() => onNavigate('custom-quote')}
-              className="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold text-xs flex items-center gap-1.5 transition shadow-xs cursor-pointer"
+              className="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold text-xs flex items-center gap-1.5 transition shadow-xs cursor-pointer whitespace-nowrap"
             >
               <Scissors className="w-3.5 h-3.5" />
-              <span>Order Custom Job</span>
+              <span>Request Custom Quote</span>
             </button>
           </div>
         </div>
 
         {/* Filters & Search Toolbar */}
-        <div className="bg-stone-900 text-white rounded-2xl p-4 sm:p-5 border border-stone-800 space-y-4 shadow-lg">
+        <div className="bg-stone-900 text-white rounded-2xl p-4 sm:p-5 border border-stone-800 space-y-4 shadow-sm">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-            {/* Category Filter Chips */}
+            {/* Category Filter Tabs */}
             <div className="flex items-center gap-1.5 overflow-x-auto pb-1 lg:pb-0 scrollbar-none">
               {[
                 { id: 'all', label: 'All Designs (25)' },
-                { id: 'patches', label: '🏷️ Custom Patches' },
-                { id: '3d_puff', label: '🧢 3D Puff Caps' },
-                { id: 'left_chest', label: '👕 Left Chest & Polos' },
-                { id: 'jacket_back', label: '🧥 Jacket Backs' },
-                { id: 'vector_art', label: '🎨 Vector Redraws' },
-                { id: 'color_separation', label: '🌈 Color Separation' }
+                { id: 'patches', label: 'Custom Patches' },
+                { id: '3d_puff', label: '3D Puff Caps' },
+                { id: 'left_chest', label: 'Left Chest & Polos' },
+                { id: 'jacket_back', label: 'Jacket Backs' },
+                { id: 'vector', label: 'Vector Redraws' },
+                { id: 'color_separation', label: 'Color Separation' }
               ].map((cat) => (
                 <button
                   key={cat.id}
                   type="button"
                   onClick={() => setActiveCategory(cat.id)}
-                  className={`px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition cursor-pointer ${
+                  className={`px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap shrink-0 transition cursor-pointer ${
                     activeCategory === cat.id
                       ? 'bg-amber-500 text-stone-950 shadow-xs'
                       : 'bg-stone-800 text-stone-300 hover:text-white hover:bg-stone-700'
@@ -687,43 +594,85 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
         )}
       </section>
 
-      {/* 4. THREE CORE SERVICES HIGHLIGHTS */}
+      {/* 3. CORE DIGITIZING, PATCH & VECTOR SERVICES */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto space-y-3 mb-12">
-          <span className="text-xs uppercase font-bold tracking-widest text-amber-700">Contract Digitizing &amp; Art Services</span>
-          <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-stone-900">
-            Precision Art for Production Machines
+          <div className="text-xs font-bold text-amber-700">
+            10+ Years Production Experience · Contract Digitizing &amp; Custom Patches
+          </div>
+          <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-stone-900 text-balance">
+            Custom Patches, Digitizing &amp; Vector Art Made Simple
           </h2>
           <p className="text-stone-600 text-sm sm:text-base leading-relaxed">
-            The Aurora Custom Digitizers solves contract decorator challenges: zero puckering on pique cotton, crisp 3D puff foam on structured caps, and clean raster-to-vector separations.
+            Every stitch file and custom patch is hand-crafted for commercial multi-head machines—giving embroidery shops, clothing brands, and teams clean runs with minimal trims and zero puckering.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {/* Service 1: Digitizing */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          {/* Service 1: Custom Patches */}
           <div className="bg-white rounded-2xl border border-stone-200 p-6 shadow-xs hover:shadow-md transition flex flex-col justify-between group">
             <div className="space-y-4">
-              <div className="w-12 h-12 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center group-hover:bg-amber-600 group-hover:text-white transition">
-                <Scissors className="w-6 h-6" />
+              <div className="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center group-hover:bg-emerald-600 group-hover:text-white transition">
+                <Bookmark className="w-5 h-5" />
               </div>
-              <h3 className="font-display font-bold text-xl text-stone-900">
-                Embroidery Digitizing
+              <h3 className="font-display font-bold text-lg text-stone-900">
+                Custom Patches
               </h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                Expert left-chest, 3D puff caps, full jacket backs, and custom patches. Engineered for high machine run speeds with minimal thread trims.
+                Embroidered, 3D PVC, laser-engraved leather, chenille varsity, woven, and sublimated patches for uniforms, hats, and jackets.
               </p>
               <ul className="space-y-1.5 text-xs text-stone-700 pt-2 border-t border-stone-100">
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-amber-600" />
-                  <span>Tajima (.DST) + Brother (.PES) + Melco (.EXP)</span>
+                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+                  <span>Iron-on, Velcro, sew-on &amp; adhesive backings</span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-amber-600" />
-                  <span>Underlay calibrated to specific fabric type</span>
+                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+                  <span>Merrowed or laser-cut border finishes</span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-amber-600" />
-                  <span>Pre-sewn on Tajima multi-head machines</span>
+                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+                  <span>Digital sewout proof before production</span>
+                </li>
+              </ul>
+            </div>
+
+            <div className="pt-6 space-y-2">
+              <button
+                type="button"
+                onClick={() => onNavigate('services', 'patches')}
+                className="w-full py-2.5 rounded-xl bg-stone-100 hover:bg-emerald-600 hover:text-white text-stone-800 font-bold text-xs transition flex items-center justify-center gap-1.5 cursor-pointer whitespace-nowrap"
+              >
+                <span>Explore Custom Patches</span>
+                <ChevronRight className="w-4 h-4" />
+              </button>
+            </div>
+          </div>
+
+          {/* Service 2: Digitizing */}
+          <div className="bg-white rounded-2xl border border-stone-200 p-6 shadow-xs hover:shadow-md transition flex flex-col justify-between group">
+            <div className="space-y-4">
+              <div className="w-11 h-11 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center group-hover:bg-amber-600 group-hover:text-white transition">
+                <Scissors className="w-5 h-5" />
+              </div>
+              <h3 className="font-display font-bold text-lg text-stone-900">
+                Embroidery Digitizing
+              </h3>
+              <p className="text-xs text-stone-600 leading-relaxed">
+                Hand-digitized left chest, 3D puff caps, jacket backs, and appliqué files engineered for fast, smooth machine runs.
+              </p>
+              <ul className="space-y-1.5 text-xs text-stone-700 pt-2 border-t border-stone-100">
+                <li className="flex items-center gap-2">
+                  <CheckCircle2 className="w-3.5 h-3.5 text-amber-600 shrink-0" />
+                  <span>Tajima (.DST), Brother (.PES), Melco (.EXP)</span>
+                </li>
+                <li className="flex items-center gap-2">
+                  <CheckCircle2 className="w-3.5 h-3.5 text-amber-600 shrink-0" />
+                  <span>Underlay &amp; pull compensation tuned per fabric</span>
+                </li>
+                <li className="flex items-center gap-2">
+                  <CheckCircle2 className="w-3.5 h-3.5 text-amber-600 shrink-0" />
+                  <span>4-hour rush and 24-hour standard delivery</span>
                 </li>
               </ul>
             </div>
@@ -732,38 +681,38 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
               <button
                 type="button"
                 onClick={() => onNavigate('services', 'digitizing')}
-                className="w-full py-2.5 rounded-xl bg-stone-100 hover:bg-amber-500 hover:text-stone-950 text-stone-800 font-bold text-xs transition flex items-center justify-center gap-1.5 cursor-pointer"
+                className="w-full py-2.5 rounded-xl bg-stone-100 hover:bg-amber-500 hover:text-stone-950 text-stone-800 font-bold text-xs transition flex items-center justify-center gap-1.5 cursor-pointer whitespace-nowrap"
               >
-                <span>Explore Digitizing Services</span>
+                <span>Explore Digitizing</span>
                 <ChevronRight className="w-4 h-4" />
               </button>
             </div>
           </div>
 
-          {/* Service 2: Vector Art */}
+          {/* Service 3: Vector Art */}
           <div className="bg-white rounded-2xl border border-stone-200 p-6 shadow-xs hover:shadow-md transition flex flex-col justify-between group">
             <div className="space-y-4">
-              <div className="w-12 h-12 rounded-xl bg-blue-100 text-blue-800 flex items-center justify-center group-hover:bg-blue-600 group-hover:text-white transition">
-                <Layers className="w-6 h-6" />
+              <div className="w-11 h-11 rounded-xl bg-blue-100 text-blue-800 flex items-center justify-center group-hover:bg-blue-600 group-hover:text-white transition">
+                <Layers className="w-5 h-5" />
               </div>
-              <h3 className="font-display font-bold text-xl text-stone-900">
+              <h3 className="font-display font-bold text-lg text-stone-900">
                 Vector Art Conversion
               </h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                Transform low-resolution pixelated JPGs, phone photos, or hand-drawn sketches into infinitely scalable production vector files.
+                Convert blurry JPGs, screenshots, or sketches into clean, scalable vector files ready for printing, DTF, and vinyl cutting.
               </p>
               <ul className="space-y-1.5 text-xs text-stone-700 pt-2 border-t border-stone-100">
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-blue-600" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-blue-600 shrink-0" />
                   <span>Adobe Illustrator (.AI), .EPS, .SVG, .PDF</span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-blue-600" />
-                  <span>Clean node reduction for smooth vinyl cutting</span>
+                  <CheckCircle2 className="w-3.5 h-3.5 text-blue-600 shrink-0" />
+                  <span>Hand-traced Bezier curves with clean nodes</span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-blue-600" />
-                  <span>Separated spot color layers with Pantone matching</span>
+                  <CheckCircle2 className="w-3.5 h-3.5 text-blue-600 shrink-0" />
+                  <span>Pantone Solid Coated spot color matching</span>
                 </li>
               </ul>
             </div>
@@ -772,7 +721,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
               <button
                 type="button"
                 onClick={() => onNavigate('services', 'vector')}
-                className="w-full py-2.5 rounded-xl bg-stone-100 hover:bg-blue-600 hover:text-white text-stone-800 font-bold text-xs transition flex items-center justify-center gap-1.5 cursor-pointer"
+                className="w-full py-2.5 rounded-xl bg-stone-100 hover:bg-blue-600 hover:text-white text-stone-800 font-bold text-xs transition flex items-center justify-center gap-1.5 cursor-pointer whitespace-nowrap"
               >
                 <span>Explore Vector Redraws</span>
                 <ChevronRight className="w-4 h-4" />
@@ -780,30 +729,30 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
             </div>
           </div>
 
-          {/* Service 3: Color Separation */}
+          {/* Service 4: Color Separation */}
           <div className="bg-white rounded-2xl border border-stone-200 p-6 shadow-xs hover:shadow-md transition flex flex-col justify-between group">
             <div className="space-y-4">
-              <div className="w-12 h-12 rounded-xl bg-purple-100 text-purple-800 flex items-center justify-center group-hover:bg-purple-600 group-hover:text-white transition">
-                <Palette className="w-6 h-6" />
+              <div className="w-11 h-11 rounded-xl bg-purple-100 text-purple-800 flex items-center justify-center group-hover:bg-purple-600 group-hover:text-white transition">
+                <Palette className="w-5 h-5" />
               </div>
-              <h3 className="font-display font-bold text-xl text-stone-900">
+              <h3 className="font-display font-bold text-lg text-stone-900">
                 Color Separation
               </h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                Spot color, simulated process, and CMYK index separations for automatic and manual screen printing presses with proper halftone angles.
+                Spot color, simulated process, and CMYK index separations for automatic and manual screen printing presses.
               </p>
               <ul className="space-y-1.5 text-xs text-stone-700 pt-2 border-t border-stone-100">
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-purple-600" />
-                  <span>Pantone Solid Coated color matching</span>
+                  <CheckCircle2 className="w-3.5 h-3.5 text-purple-600 shrink-0" />
+                  <span>Pantone Solid Coated ink matching</span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-purple-600" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-purple-600 shrink-0" />
                   <span>Underbase chokes &amp; registration targets</span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-purple-600" />
-                  <span>Film-ready print files with angle specs</span>
+                  <CheckCircle2 className="w-3.5 h-3.5 text-purple-600 shrink-0" />
+                  <span>Press-ready film files with halftone angles</span>
                 </li>
               </ul>
             </div>
@@ -812,7 +761,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
               <button
                 type="button"
                 onClick={() => onNavigate('services', 'separation')}
-                className="w-full py-2.5 rounded-xl bg-stone-100 hover:bg-purple-600 hover:text-white text-stone-800 font-bold text-xs transition flex items-center justify-center gap-1.5 cursor-pointer"
+                className="w-full py-2.5 rounded-xl bg-stone-100 hover:bg-purple-600 hover:text-white text-stone-800 font-bold text-xs transition flex items-center justify-center gap-1.5 cursor-pointer whitespace-nowrap"
               >
                 <span>Explore Color Separation</span>
                 <ChevronRight className="w-4 h-4" />
@@ -1147,13 +1096,13 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
         </div>
       </section>
 
-      {/* 7. VERIFIED CUSTOMER TESTIMONIALS */}
+      {/* 6. VERIFIED CUSTOMER TESTIMONIALS */}
       <section className="bg-stone-100 py-16 border-y border-stone-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="text-center max-w-2xl mx-auto space-y-2">
-            <span className="text-xs uppercase font-bold tracking-widest text-amber-700">Trusted by 1,200+ Decorators</span>
-            <h2 className="font-display text-3xl font-extrabold text-stone-900">
-              Contract Embroiderers Love The Aurora
+            <span className="text-xs font-bold text-amber-700">10+ Years Serving 1,200+ Embroidery Shops &amp; Brands</span>
+            <h2 className="font-display text-3xl font-extrabold text-stone-900 text-balance">
+              Trusted by Contract Embroiderers &amp; Apparel Brands
             </h2>
           </div>
 
@@ -1177,10 +1126,10 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                 <div className="pt-3 border-t border-stone-100 flex items-center justify-between text-xs">
                   <div>
                     <div className="font-bold text-stone-900">{test.name}</div>
-                    <div className="text-stone-500 text-[11px]">{test.role} • {test.company}</div>
+                    <div className="text-stone-500 text-[11px]">{test.role} · {test.company}</div>
                   </div>
-                  <span className="text-[10px] uppercase font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">
-                    Verified
+                  <span className="text-[11px] font-semibold text-emerald-700">
+                    Verified Client
                   </span>
                 </div>
               </div>
@@ -1189,41 +1138,41 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
         </div>
       </section>
 
-      {/* 8. CALL TO ACTION BANNER WITH WHATSAPP & INSTAGRAM */}
+      {/* 7. CALL TO ACTION BANNER */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-gradient-to-r from-amber-600 to-amber-700 rounded-3xl p-8 sm:p-12 text-white shadow-xl flex flex-col md:flex-row items-center justify-between gap-8">
+        <div className="bg-amber-600 rounded-3xl p-8 sm:p-12 text-white shadow-lg flex flex-col md:flex-row items-center justify-between gap-8">
           <div className="space-y-2 max-w-xl text-center md:text-left">
-            <div className="inline-flex items-center gap-2 bg-amber-900/40 px-3 py-1 rounded-full text-xs font-bold text-amber-200">
+            <div className="text-xs font-bold text-amber-100 flex items-center justify-center md:justify-start gap-2">
               <Clock className="w-3.5 h-3.5" />
-              <span>4-Hour Rush Turnaround Available Now</span>
+              <span>4-Hour Rush &amp; 24-Hour Standard Delivery</span>
             </div>
-            <h3 className="font-display text-3xl font-extrabold">
-              Have an urgent contract embroidery or patch deadline?
+            <h3 className="font-display text-3xl font-extrabold text-balance">
+              Ready to digitize your logo or order custom patches?
             </h3>
-            <p className="text-amber-100 text-sm">
-              Send your design directly to master digitizer James on WhatsApp (<strong>{WHATSAPP_NUM}</strong>), follow on Instagram (<strong>@james.theauroracd</strong>), or submit online.
+            <p className="text-amber-50 text-sm">
+              Upload your artwork online for an instant quote or message master digitizer James directly on WhatsApp (<strong>{WHATSAPP_NUM}</strong>).
             </p>
           </div>
 
           <div className="flex flex-col sm:flex-row items-center gap-3 shrink-0">
+            <button
+              type="button"
+              onClick={() => onNavigate('custom-quote')}
+              className="px-6 py-3.5 rounded-xl bg-stone-950 hover:bg-stone-900 text-amber-400 font-extrabold text-sm shadow-lg transition flex items-center gap-2 cursor-pointer whitespace-nowrap"
+            >
+              <Zap className="w-4 h-4 text-amber-400" />
+              <span>Request Custom Quote</span>
+            </button>
+
             <a
-              href={`${WHATSAPP_LINK}?text=${encodeURIComponent('Hi James! I have an urgent digitizing rush job or custom patch order.')}`}
+              href={`${WHATSAPP_LINK}?text=${encodeURIComponent('Hi James! I have a digitizing job or custom patch order.')}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-black text-sm shadow-xl transition flex items-center gap-2 cursor-pointer"
+              className="px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-black text-sm shadow-lg transition flex items-center gap-2 cursor-pointer whitespace-nowrap"
             >
               <Phone className="w-4 h-4" />
               <span>WhatsApp {WHATSAPP_NUM}</span>
             </a>
-
-            <button
-              type="button"
-              onClick={() => onNavigate('custom-quote')}
-              className="px-6 py-3.5 rounded-xl bg-stone-950 hover:bg-stone-900 text-amber-400 font-extrabold text-sm shadow-2xl transition flex items-center gap-2 cursor-pointer"
-            >
-              <Zap className="w-4 h-4 text-amber-400" />
-              <span>Upload Artwork Online</span>
-            </button>
           </div>
         </div>
       </section>
