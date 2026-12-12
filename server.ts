@@ -448,6 +448,14 @@ async function startServer() {
     fs.existsSync(path.join(APP_ROOT, 'node_modules', 'vite'));
 
   if (canUseViteDev) {
+    app.get('/download/cpanel-release.zip', (req, res) => {
+      const zipPath = path.join(APP_ROOT, 'aurora-cpanel-release.zip');
+      if (!fs.existsSync(zipPath)) {
+        return res.status(404).json({ error: 'Release zip not found' });
+      }
+      res.download(zipPath, 'aurora-cpanel-release.zip');
+    });
+
     const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: { middlewareMode: true },
