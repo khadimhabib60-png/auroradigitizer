@@ -1,4 +1,4 @@
-import 'dotenv/config';
+import dotenv from 'dotenv';
 import express from 'express';
 import path from 'path';
 import fs from 'fs';
@@ -19,6 +19,8 @@ function resolveAppRoot(): string {
 }
 
 const APP_ROOT = resolveAppRoot();
+dotenv.config({ path: path.join(APP_ROOT, '.env') });
+dotenv.config();
 const app = express();
 app.set('trust proxy', 1);
 const PORT = process.env.PORT || 3000;
@@ -440,7 +442,12 @@ app.post('/api/stripe/create-payment-intent', (req, res) => {
 // VITE MIDDLEWARE & STATIC SERVING
 // ==========================================
 async function startServer() {
-  if (process.env.NODE_ENV !== 'production') {
+  const canUseViteDev =
+    process.env.NODE_ENV !== 'production' &&
+    fs.existsSync(path.join(APP_ROOT, 'vite.config.ts')) &&
+    fs.existsSync(path.join(APP_ROOT, 'node_modules', 'vite'));
+
+  if (canUseViteDev) {
     const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: { middlewareMode: true },
